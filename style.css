@@ -1,15 +1,19 @@
 html, body {
     background-color: #f498d2;
-    color:whitesmoke;
-    font-family: 'Geist', 'Times New Roman';
-    
+    color: black;
+    font-family: "Comic Sans MS", 'Geist';
 }
 
+
 .line {
-    color:whitesmoke;
+    color: black;
 }
 
 a {
-    color:whitesmoke;
+    color: black;
     font-size: 15px;
+}
+
+#small-text {
+    text-align: center;
 }
