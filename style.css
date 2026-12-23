@@ -1,7 +1,7 @@
 html, body {
     background-color: #f498d2;
     color: black;
-    font-family: "Comic Sans MS", 'Geist';
+    font-family: 'Geist', 'Arial';
 }
 
 
@@ -9,7 +9,10 @@ html, body {
     color: black;
 }
 
+#bottom-text {
+    text-align: center;
+}
+
 a {
     color: black;
-    font-size: 15px;
 }
