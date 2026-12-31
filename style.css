@@ -9,12 +9,10 @@ html, body {
     color: whitesmoke;
 }
 
-#div69 {
-    padding-bottom: 100px; /* to make the text stay at the bottom */
-}
-
 #bottom-text {
     text-align: center;
+    bottom: 0;
+    font-size: small;
 }
 
 a {
