@@ -5,14 +5,30 @@ html, body {
 }
 
 
-.line {
+hr {
     color: whitesmoke;
+}
+
+#box + hr {
+    margin-top: 0;
+}
+
+#box {
+    padding-bottom: 300px;
+    position: relative;
 }
 
 #bottom-text {
     text-align: center;
     bottom: 0;
     font-size: small;
+}
+
+#m {
+    width: 300px;
+    position: absolute;
+    right: 0;
+    bottom: 0;
 }
 
 a {
