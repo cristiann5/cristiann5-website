@@ -15,13 +15,11 @@ hr {
 
 #box {
     position: relative;
-    padding-right: 320px;
+    padding-right: 420px;
 }
 
-#bottom-text {
-    text-align: center;
-    bottom: 0;
-    font-size: small;
+#links {
+    padding-bottom: 20px;
 }
 
 #monika {
