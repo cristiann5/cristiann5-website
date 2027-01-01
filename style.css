@@ -14,8 +14,8 @@ hr {
 }
 
 #box {
-    padding-bottom: 300px;
     position: relative;
+    padding-right: 320px;
 }
 
 #bottom-text {
@@ -24,8 +24,8 @@ hr {
     font-size: small;
 }
 
-#m {
-    width: 300px;
+#monika {
+    width: 320px;
     position: absolute;
     right: 0;
     bottom: 0;
